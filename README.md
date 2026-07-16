@@ -81,11 +81,9 @@ def recommend_movies(selected_movie, movie_data, similarity_matrix):
 
 A possible user interface could contain a movie search box, genre filters, rating filters, and recommendation cards.
 
-<!-- Add your own project screenshot here after uploading it to GitHub. -->
 
-```markdown
-![AI Movie Recommender Interface](images/movie-recommender-interface.png)
-```
+![AI Movie Recommender Interface](/Movie_Recommender.png)
+
 
 ## Data sources and AI methods
 
